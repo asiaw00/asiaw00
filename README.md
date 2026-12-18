@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm Asia, a Data Science graduate student, with a certificate in Machine Learning. 
+I'm Asia. A Data Science graduate student, with a certificate in Machine Learning. 
 A lot of my projects are focused on Public Health & Health Care analysis. 
 Languages I use are Python & R. 
 
